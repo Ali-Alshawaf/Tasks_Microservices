@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Services/" />
+  <Folder Name="/Services/NotificationServices/">
+    <Project Path="Services/NotificationServices/NotificationService.Application/NotificationService.Application.csproj" />
+    <Project Path="Services/NotificationServices/NotificationService.Core/NotificationService.Core.csproj" />
+    <Project Path="Services/NotificationServices/NotificationService.Infrastructure/NotificationService.Infrastructure.csproj" />
+    <Project Path="Services/NotificationServices/NotificationService.Worker/NotificationService.Worker.csproj" />
+  </Folder>
+  <Folder Name="/Services/TaskServices/">
+    <Project Path="Services/TaskServices/TaskService.API/TaskService.API.csproj" />
+    <Project Path="Services/TaskServices/TaskService.Application/TaskService.Application.csproj" />
+    <Project Path="Services/TaskServices/TaskService.Core/TaskService.Core.csproj" />
+    <Project Path="Services/TaskServices/TaskService.Infrastructure/TaskService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Shared/">
+    <Project Path="Shared/BuildingBlocks.Messaging/BuildingBlocks.Messaging.csproj" />
+  </Folder>
+</Solution>
